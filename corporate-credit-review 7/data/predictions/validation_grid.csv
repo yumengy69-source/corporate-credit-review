@@ -1,0 +1,27 @@
+model,feature_set,settings,validation_mae_pp
+OLS,current_levels,{},201.5508757181542
+Regression tree,current_levels,"{""max_depth"": 2, ""min_samples_leaf"": 30}",210.8726656120996
+Regression tree,current_levels,"{""max_depth"": 2, ""min_samples_leaf"": 10}",169.35130534042966
+Regression tree,current_levels,"{""max_depth"": 4, ""min_samples_leaf"": 30}",209.76229034120746
+Regression tree,current_levels,"{""max_depth"": 4, ""min_samples_leaf"": 10}",155.43951182193524
+Regression tree,current_levels,"{""max_depth"": 8, ""min_samples_leaf"": 30}",210.69061276375217
+Regression tree,current_levels,"{""max_depth"": 8, ""min_samples_leaf"": 10}",157.07727669018945
+Random forest,current_levels,"{""max_depth"": 2, ""min_samples_leaf"": 30}",198.05025819101624
+Random forest,current_levels,"{""max_depth"": 2, ""min_samples_leaf"": 10}",199.83106935385337
+Random forest,current_levels,"{""max_depth"": 4, ""min_samples_leaf"": 30}",197.93727187918995
+Random forest,current_levels,"{""max_depth"": 4, ""min_samples_leaf"": 10}",198.7789044739745
+Random forest,current_levels,"{""max_depth"": 8, ""min_samples_leaf"": 30}",198.0999098107448
+Random forest,current_levels,"{""max_depth"": 8, ""min_samples_leaf"": 10}",198.4592651083962
+OLS,current_levels_and_changes,{},238.75137394700454
+Regression tree,current_levels_and_changes,"{""max_depth"": 2, ""min_samples_leaf"": 30}",210.8726656120996
+Regression tree,current_levels_and_changes,"{""max_depth"": 2, ""min_samples_leaf"": 10}",273.6340724272605
+Regression tree,current_levels_and_changes,"{""max_depth"": 4, ""min_samples_leaf"": 30}",210.1380591685198
+Regression tree,current_levels_and_changes,"{""max_depth"": 4, ""min_samples_leaf"": 10}",278.5354701721838
+Regression tree,current_levels_and_changes,"{""max_depth"": 8, ""min_samples_leaf"": 30}",210.3283835311502
+Regression tree,current_levels_and_changes,"{""max_depth"": 8, ""min_samples_leaf"": 10}",278.70062107850026
+Random forest,current_levels_and_changes,"{""max_depth"": 2, ""min_samples_leaf"": 30}",195.97505811849203
+Random forest,current_levels_and_changes,"{""max_depth"": 2, ""min_samples_leaf"": 10}",222.75225820026856
+Random forest,current_levels_and_changes,"{""max_depth"": 4, ""min_samples_leaf"": 30}",195.43731684858653
+Random forest,current_levels_and_changes,"{""max_depth"": 4, ""min_samples_leaf"": 10}",221.66189500183137
+Random forest,current_levels_and_changes,"{""max_depth"": 8, ""min_samples_leaf"": 30}",195.69495650531917
+Random forest,current_levels_and_changes,"{""max_depth"": 8, ""min_samples_leaf"": 10}",221.2332372819273

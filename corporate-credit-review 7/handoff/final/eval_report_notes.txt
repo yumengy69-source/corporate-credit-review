@@ -1,0 +1,37 @@
+# Decision Evaluation and Robustness
+
+## Evaluation methodology
+
+We evaluated the proposed credit review policy against forecast-only, vulnerability-only, leverage-first and repeated random selection strategies using actual profitability outcomes from 2,815 test companies across three target years.
+
+The reference scenario assumes an annual review capacity of 10%, a review cost of $150, a hypothetical value of $50 per priority point, a vulnerability weight of 1, and a deterioration cap of 10 percentage points. Benchmark strategies are evaluated at matched review counts within each year. Random selection results are averaged across 500 repetitions per year.
+
+## Key findings
+
+**Forecasting improves review prioritization.** At the reference capacity of 280 reviews, the combined policy captures 20.03% of total capped profitability deterioration, compared with 19.65% for forecast-only, 14.45% for vulnerability-only, 12.75% for leverage-first and 9.94% for random selection.
+
+**The improvement is primarily severity-driven.** The combined policy achieves a hit rate of 46.79%, comparable to random selection at 46.14%. However, average capped deterioration captured per review increases from 2.07 to 4.18 percentage points.
+
+**Prediction accuracy and decision effectiveness are not necessarily aligned.** Although the zero-change baseline achieves the lowest overall forecast MAE, both random forest specifications produce higher deterioration capture rates. This demonstrates the importance of evaluating predictive models in the context of their downstream decisions.
+
+**The incremental benefit of vulnerability adjustment is model-dependent.** Under the reference assumptions, the original random forest benefits modestly from vulnerability adjustment, increasing deterioration capture from 19.65% to 20.03%. Conversely, the clipped random forest achieves higher capture without vulnerability adjustment, at 22.23% compared with 20.88%.
+
+## Sensitivity and robustness
+
+We evaluated 102 scenarios covering review capacity, vulnerability weight, individual financial vulnerability components, deterioration caps, review costs, hypothetical value per priority point and expected deterioration estimation methods.
+
+Forecast-driven prioritization outperforms vulnerability-only and random selection across the tested review capacity levels for the original forest. Results are relatively stable when individual vulnerability component weights are doubled or removed under the reference assumptions.
+
+The optimal vulnerability adjustment depends on the forecasting model. Economic assumptions also materially influence review eligibility and realized hypothetical utility. Under a 20% capacity scenario with a value of $25 per priority point, optional allocation conducts 438 reviews rather than 562 while generating higher realized hypothetical net value.
+
+## Limitations
+
+The evaluation measures profitability deterioration rather than default probability or credit losses. Monetary outcomes represent hypothetical screening utility rather than demonstrated financial savings. The dataset lacks lender-specific exposures and evidence of the causal benefits of credit reviews.
+
+Approximately 83% of test companies belong to the 2018 outcome year, meaning pooled results are heavily influenced by that year. The transferability of validation residuals to subsequent periods and the influence of extreme profitability changes are additional limitations.
+
+The model and sensitivity comparisons are descriptive test-set evidence and should not be interpreted as independent validation of parameters selected after observing test outcomes.
+
+## Overall conclusion
+
+Forecasting models provide meaningful incremental information for corporate credit review prioritization, even when conventional predictive accuracy is modest. The primary benefit is improved identification of severe profitability deterioration. However, more complex vulnerability adjustments do not consistently improve decisions, and the appropriate review strategy depends on forecasting performance, resource constraints and economic assumptions.

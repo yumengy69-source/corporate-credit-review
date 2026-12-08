@@ -1,0 +1,14 @@
+model,feature_set,training_target,settings,validation_mae_pp,main_for_policy
+Zero change,none,original,{},105.78594197261168,False
+OLS,current_levels,original,{},201.5508757181542,False
+OLS,current_levels,clipped,{},105.21871030287187,False
+Regression tree,current_levels,original,"{""max_depth"": 4, ""min_samples_leaf"": 10}",155.43951182193524,False
+Regression tree,current_levels,clipped,"{""max_depth"": 4, ""min_samples_leaf"": 10}",100.94755382305023,False
+Random forest,current_levels,original,"{""max_depth"": 4, ""min_samples_leaf"": 30}",197.93727187918995,False
+Random forest,current_levels,clipped,"{""max_depth"": 4, ""min_samples_leaf"": 30}",104.01228942803098,False
+OLS,current_levels_and_changes,original,{},238.75137394700454,False
+OLS,current_levels_and_changes,clipped,{},105.76603308398884,False
+Regression tree,current_levels_and_changes,original,"{""max_depth"": 4, ""min_samples_leaf"": 30}",210.1380591685198,False
+Regression tree,current_levels_and_changes,clipped,"{""max_depth"": 4, ""min_samples_leaf"": 30}",105.96784985531701,False
+Random forest,current_levels_and_changes,original,"{""max_depth"": 4, ""min_samples_leaf"": 30}",195.43731684858653,True
+Random forest,current_levels_and_changes,clipped,"{""max_depth"": 4, ""min_samples_leaf"": 30}",103.89774210376423,False

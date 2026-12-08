@@ -1,0 +1,44 @@
+IEOR 242A TEAM 1
+EVALUATION HANDOFF FROM JIARUI TO YUMENG
+
+## Overview
+
+This package contains the policy backtesting, forecasting model comparison, sensitivity analysis, presentation figures and dashboard verification results for the Corporate Credit Review project.
+
+## How to reproduce the analysis
+
+1. Open `Jiarui_Evaluation.ipynb` in Google Colab
+2. Upload `Daniel_decision_handoff_for_Jiarui.zip` to the Colab runtime. 
+3. Run all notebook cells sequentially.
+4. All evaluation outputs will be generated in `Daniel_handoff/outputs/jiarui_evaluation_outputs/`.
+*******
+OR you can unzip the file yourself, and please redirect the folders to your local folders
+*******
+
+Required Python packages: pandas, numpy, matplotlib and IPython.
+
+## Recommended files (all stored in outputs folder unless specified)
+
+- `eval_report_notes.txt`: in docs folder - methodology, key findings, conclusions and limitations.
+- `jiarui_evaluation_outputs/baseline_summary.csv`: main policy comparison.
+- `jiarui_evaluation_outputs/all_models_summary.csv`: decision performance across all 13 forecasting specifications.
+- `jiarui_evaluation_outputs/sensitivity_summary.csv`: results across 102 sensitivity scenarios.
+- `jiarui_evaluation_outputs/reference_scenario.csv`: selected companies for dashboard verification.
+- `jiarui_evaluation_outputs/reference_summary.csv`: reference scenario evaluation metrics.
+- `jiarui_evaluation_outputs/01-09.png`: presentation-ready charts.
+
+## Reference assumptions
+
+Original random forest with historical changes, annual review capacity of 10% rounded down, review cost of $150, hypothetical value of $50 per priority point, vulnerability weight of 1, equal vulnerability component weights, and a deterioration cap of 10 percentage points.
+
+## Dashboard verification
+
+For target year 2018, the reference scenario should select 233 of 2,336 companies, capture approximately 21.71% of capped deterioration, and generate approximately $137,474 in expected net review value and $44,759 in realized hypothetical net review value.
+
+## Important considerations
+
+Capture rates and hit rates are stored as fractions and should be formatted as percentages when displayed. Random selection results represent averages across 500 simulations per year.
+
+Expected and realized monetary values must be clearly distinguished. Neither represents demonstrated financial savings or avoided credit losses.
+
+The combined policy, benchmark strategies and sensitivity scenarios should be evaluated consistently with the notebook methodology.
