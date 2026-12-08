@@ -1,0 +1,9 @@
+Test,Capacity,Expected selections,Actual selections,Status
+Zero capacity,0,0,0,PASS
+Limited capacity,1,1,1,PASS
+Excess capacity,10,2,2,PASS
+All negative values,3,0,0,PASS
+All positive values,3,3,3,PASS
+Exactly zero net value,1,0,0,PASS
+Tied net values,2,2,2,PASS
+Empty dataset,3,0,0,PASS

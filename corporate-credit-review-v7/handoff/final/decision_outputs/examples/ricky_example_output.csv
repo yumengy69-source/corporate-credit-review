@@ -1,0 +1,4 @@
+company_id,priority_score,net_value,rank,eligible,selected
+A,5.7,135.0,1,True,True
+B,4.4,70.00000000000003,2,True,True
+C,2.0,-50.0,3,False,False
