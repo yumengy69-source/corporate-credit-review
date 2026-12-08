@@ -1,4 +1,0 @@
-split,rows,unique_companies,feature_year_min,feature_year_max,target_year_min,target_year_max,source_missing_cells,rows_dropped,target_min_pp,target_median_pp,target_max_pp,target_abs_gt_100pp,rows_with_any_feature_clipped
-train,3142,3142,2000,2013,2001,2014,0,0,-94969.230769230766,-0.4895539103822264,2475.6665027053614,131,389
-validation,233,233,2014,2014,2015,2015,0,0,-3024.0586290319916,-0.80548159754946502,4639.9999999999991,30,44
-test,2815,2815,2015,2017,2016,2018,0,0,-23244.847822827647,0.25106103192265583,11073.809523809525,101,378
